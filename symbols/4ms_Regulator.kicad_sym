@@ -1327,6 +1327,17 @@
 				)
 			)
 		)
+		(property "JLCPCB ID" "C5370024"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Production Stage" "A"
 			(at -2.54 -16.51 0)
 			(show_name no)
@@ -3935,6 +3946,17 @@
 		)
 		(property "Part Number" "TAR5S33UTE85LF"
 			(at 0 -19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB ID" "C3745113"
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)

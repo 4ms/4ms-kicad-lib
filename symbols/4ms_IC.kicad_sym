@@ -38239,7 +38239,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" ""
+		(property "JLCPCB ID" "C38558044"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
