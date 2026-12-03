@@ -1,0 +1,1 @@
+Commit message is wrong: this commit adds the TLV320DAC3203IRGER symbol to 4ms_IC.kicad_sym (TLV320DAC3203 with VQFN-24-1EP footprint, EP pin 25, TI part number/datasheet). The 220uF RVT0J221M0605 cap was added in 2670340.
