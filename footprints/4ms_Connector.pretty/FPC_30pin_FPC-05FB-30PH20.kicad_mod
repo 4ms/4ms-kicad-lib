@@ -4988,15 +4988,15 @@
 			(checksum "DFD2D2F1F5656FDAAC70609DE01F1B7D")
 		)
 	)
-	(model "${KICAD_4MS_LIBS}/3dmodels/Connector_FFC-FPC.3dshapes/FPC-05FB-30PH20.stp"
+	(model "${KICAD_4MS_LIBS}/3dmodels/Connector_FFC-FPC.3dshapes/FPC-05FB-30PH20.step"
 		(offset
-			(xyz 0 -4.9 0)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 -0 -0)
+			(xyz 0 0 0)
 		)
 	)
 )

@@ -1,0 +1,201 @@
+(footprint "Faceplate_Window_ER-TFT028-2_Touch"
+	(version 20260206)
+	(generator "tehom_make_p1_circle_footprints")
+	(generator_version "1.0")
+	(layer "F.Cu")
+	(descr "ER-TFT028-2 with ER-TPC028-2 touch panel, faceplate cutout: a 77.0 mm hole with a notch to x 44.0 (the sensor tab, the LCD's chin and the FPC bond), and a 96.20 mm pocket 0.875 mm deep milled into the front (User.1) so the 95.86 mm lens sits flush with the faceplate, held by its 0.175 mm 3M 300LSE ring. Lens top flush with the front.")
+	(tags "screen display window cutout pocket milled TFT touch faceplate ER-TFT028-2")
+	(property "Reference" "REF**"
+		(at 0 -50 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d66e0a1-c961-5c35-9565-a4ae4451d8a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Faceplate_Window_ER-TFT028-2_Touch"
+		(at 0 50 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e5f53a3-2488-5e40-af0c-13c4599bc15a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.buydisplay.com/download/manual/ER-TFT028-2_Datasheet.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "02d05bf6-4b53-534d-9314-4156fdc9a23d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "ER-TFT028-2 touch display: 77.0 mm cutout + 96.20 x 0.875 mm deep lens pocket"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "18faf08a-fa44-5ce0-ad6f-a4ed5a04a991")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_arc
+		(start 34.2929 -17.5)
+		(mid -38.5 0)
+		(end 34.2929 17.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "39cd9497-a2a2-559a-82f6-463dc5c20939")
+	)
+	(fp_line
+		(start 34.2929 17.5)
+		(end 43 17.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "97bebaa1-8ea7-5a66-b62f-87e5f866594c")
+	)
+	(fp_arc
+		(start 43 17.5)
+		(mid 43.7071 17.2071)
+		(end 44 16.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "26bb456d-2ea9-589b-9904-a263ceb0d6f3")
+	)
+	(fp_line
+		(start 44 16.5)
+		(end 44 -16.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "275fcde1-a395-5703-b3d2-4c20fac99fe4")
+	)
+	(fp_arc
+		(start 44 -16.5)
+		(mid 43.7071 -17.2071)
+		(end 43 -17.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8b02aa0c-ea47-5e3d-9706-ecb06b3e4732")
+	)
+	(fp_line
+		(start 43 -17.5)
+		(end 34.2929 -17.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "91d079e5-2465-58e7-a93c-a61a494baed8")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 48.1 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "User.1")
+		(uuid "43e8ab71-c3f9-51d9-8e48-934fda94825f")
+	)
+	(fp_text user "POCKET 96.20 DIA x 0.875 +0/-0.05 DEEP FROM FRONT, FLAT FLOOR"
+		(at 0 -49.6 0)
+		(unlocked yes)
+		(layer "User.1")
+		(uuid "ede0b772-0a8d-5a2d-b857-ac426b6e7940")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(fp_text user "POCKET 96.20 DIA x 0.875 +0/-0.05 DEEP FROM FRONT, FLAT FLOOR"
+		(at 0 -49.6 0)
+		(unlocked yes)
+		(layer "Dwgs.User")
+		(uuid "9ae7a44c-b9be-5aa0-bc7a-9e9c450f6c0d")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(fp_circle
+		(center 0 0)
+		(end 48.1 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "f4c828a0-992f-562f-ac9b-45d137d2e289")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 47.93 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "359170c4-6d28-5174-aaa0-c17969223c37")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 35.32 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "182dd8ad-f2c7-5407-b3c1-eed2506ebed5")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 48.4 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cc8b07e3-dfe9-5ee9-b9fa-983e0397a974")
+	)
+	(embedded_fonts no)
+)
