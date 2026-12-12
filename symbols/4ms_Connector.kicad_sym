@@ -16237,7 +16237,7 @@
 				)
 			)
 		)
-		(property "Description" "1.09 OLED Buydisplay symbol"
+		(property "Description" "1.09in OLED screen (BuyDisplay ER-OLED1.09-2W) on 14-pin 0.5mm FPC connector, BOTTOM contact (contacts toward PCB), slide lock, R/A SMD. JUSHUO AFC07-S14FCC-00"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16248,7 +16248,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C11087"
+		(property "Specifications" "14-pin 0.5mm FPC/FFC connector, BOTTOM contact, slide lock (ZIF), R/A SMD, H=2.0mm, for 0.3mm FPC"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16259,7 +16259,62 @@
 				)
 			)
 		)
-		(property "ki_keywords" "connector"
+		(property "Manufacturer" "JUSHUO"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "AFC07-S14FCC-00"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB ID" "C38179"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Production Stage" "A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Note" "Connector is the placed part. Screen BuyDisplay ER-OLED1.09-2W is bought separately. NOT the top-contact AFC07-S14ECC-00 (C11087): wrong contact side, screen will not connect."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector OLED SSD1312 FPC bottom contact AFC07-S14FCC-00"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
