@@ -618,7 +618,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+		(property "Footprint" "4ms_Package_SOT:SOT-353_SC-70-5"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1249,7 +1249,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-16W_5.3x10.2mm_P1.27mm"
+		(property "Footprint" "4ms_Package_SOIC:SOIC-16W_5.3x10.2mm_P1.27mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -118171,7 +118171,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "4ms_Package_SOT:SOT-23-6"
 			(at -1.27 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)

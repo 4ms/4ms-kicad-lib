@@ -3457,7 +3457,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Wuerth_MAPI-2510"
+		(property "Footprint" "4ms_Inductor:L_Wuerth_MAPI-2510"
 			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)

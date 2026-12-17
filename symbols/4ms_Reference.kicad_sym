@@ -1331,7 +1331,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "4ms_Package_SOT:SOT-23-6"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1847,7 +1847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "4ms_Package_SOT:SOT-23-6"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
