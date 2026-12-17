@@ -1239,7 +1239,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74HC165D"
+		(property "Value" "74HC165D"
 			(at -7.62 -21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1249,7 +1249,7 @@
 				)
 			)
 		)
-		(property "Footprint" "4ms_Package_SOIC:SOIC-16W_5.3x10.2mm_P1.27mm"
+		(property "Footprint" "4ms_Package_SOIC:SOIC-16_3.9x9.9mm_Pitch1.27mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1282,7 +1282,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Texas Instruments"
+		(property "Specifications" "8-bit parallel-in/serial-out shift register, 2-6V, SO-16 (SOT109-1) 3.9mm body"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1293,7 +1293,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part #" "SN74HC165D"
+		(property "Manufacturer" "Nexperia"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1304,7 +1304,29 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C18723510"
+		(property "Part Number" "74HC165D,653"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB ID" "C5613"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Production Stage" "A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5509,7 +5531,7 @@
 				)
 			)
 		)
-		(property "Value" "APS6404L-3SQRx-SN"
+		(property "Value" "APS6404L-3SQR-SN"
 			(at 11.684 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5552,7 +5574,51 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C3028887"
+		(property "Specifications" "64Mbit QSPI pseudo-SRAM, 133MHz, 2.7-3.6V, SOIC-8 3.9mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "AP Memory"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "APS6404L-3SQR-SN"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB ID" "C5333729"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Production Stage" "A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
