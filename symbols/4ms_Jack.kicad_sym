@@ -3324,7 +3324,7 @@
 				(justify left)
 			)
 		)
-		(property "Part Number" "SJ-3523-SMT-TR "
+		(property "Part Number" "SJ-3523-SMT-TR"
 			(at -10.16 -19.812 0)
 			(show_name no)
 			(do_not_autoplace no)

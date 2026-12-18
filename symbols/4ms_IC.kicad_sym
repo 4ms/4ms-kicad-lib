@@ -86,7 +86,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" "C2918951 "
+		(property "JLCPCB ID" "C2918951"
 			(at 0.254 -23.114 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33256,7 +33256,7 @@
 				)
 			)
 		)
-		(property "Alt JLCPCB ID" "C412875 "
+		(property "Alt JLCPCB ID" "C412875"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
