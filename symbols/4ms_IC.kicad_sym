@@ -113909,7 +113909,7 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U13"
+		(property "Reference" "U"
 			(at 11.1973 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -113931,7 +113931,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "4ms_Package_QFP:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
+		(property "Footprint" "4ms_Package_QFP:Texas_RGE0024H_VQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
 			(at 0 -52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -113999,7 +113999,7 @@
 				)
 			)
 		)
-		(property "JLCPCB ID" ""
+		(property "JLCPCB ID" "C2865348"
 			(at 0 -67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -114043,7 +114043,7 @@
 				)
 			)
 		)
-		(property "ki_fp_filters" "VQFN*4x4mm*P0.5mm*"
+		(property "ki_fp_filters" "Texas*RGE0024H*VQFN*4x4mm*P0.5mm* VQFN*4x4mm*P0.5mm*"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
