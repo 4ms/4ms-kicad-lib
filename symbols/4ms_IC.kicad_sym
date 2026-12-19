@@ -896,6 +896,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Nexperia"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "74HC138D,653"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "ki_keywords" "demux"
 			(at 0 0 0)
 			(show_name no)
@@ -41703,7 +41725,7 @@
 				)
 			)
 		)
-		(property "Part Number" "RP2350"
+		(property "Part Number" "RP2350A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

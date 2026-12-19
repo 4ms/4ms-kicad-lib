@@ -2920,7 +2920,7 @@
 				(justify left)
 			)
 		)
-		(property "Manufacturer" "Vishay Dale"
+		(property "Manufacturer" "Abracon"
 			(at -2.54 -9.398 0)
 			(show_name no)
 			(do_not_autoplace no)
