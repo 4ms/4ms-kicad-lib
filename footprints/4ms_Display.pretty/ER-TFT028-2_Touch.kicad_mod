@@ -3,7 +3,7 @@
 	(generator "tehom_make_p1_circle_footprints")
 	(generator_version "1.0")
 	(layer "F.Cu")
-	(descr "ER-TFT028-2 2.8in 480x480 round MIPI TFT (ST7701S) with the ER-TPC028-2 capacitive touch panel (GT911), lens 95.86 mm OD on top of the faceplate in a 0.875 mm pocket (Faceplate_Window_ER-TFT028-2_Touch), for a 10 mm faceplate stack: the 30-pin FPC drops through the faceplate notch and a 2.4 x 32.7 mm slot in the main PCB (Edge.Cuts) and turns back under the board into a FPC-05FB-30PH20 socket on the bottom side (front facing +X; FPC pin n lands on pad n), plugged in from underneath once the screen is glued in. The FPC hangs up to 5.1 mm below the board between the slot and the socket (bottom courtyard). https://www.buydisplay.com/download/manual/ER-TFT028-2_Datasheet.pdf")
+	(descr "ER-TFT028-2 2.8in 480x480 round MIPI TFT (ST7701S) with the ER-TPC028-2 capacitive touch panel (GT911), lens 95.86 mm OD flush with the front of a 2 mm aluminium faceplate (Faceplate_Window_ER-TFT028-2_Touch), glued on a stand screwed to the main PCB (Tehom_mech:Screen_Stand_p1_circle, which also keeps top-side parts out from under it): the 30-pin FPC drops through the stand's open side and a 3.6 x 34.5 mm slot in the main PCB (Edge.Cuts) and turns back under the board into a FPC-05FB-30PH20 socket on the bottom side (front facing +X; FPC pin n lands on pad n), plugged in from underneath once the screen is glued in. The FPC hangs up to 4.8 mm below the board between the slot and the socket (bottom courtyard). https://www.buydisplay.com/download/manual/ER-TFT028-2_Datasheet.pdf")
 	(tags "TFT display screen round touch ER-TFT028-2 ER-TPC028-2 EastRising BuyDisplay MIPI ST7701S GT911 FPC-05FB-30PH20")
 	(property "Reference" "REF**"
 		(at 35.5 -11.5 0)
@@ -108,7 +108,7 @@
 		(uuid "34c34588-3719-51a6-bb89-b8137e43deb4")
 	)
 	(fp_text user "FPC down through the slot to the socket on the bottom"
-		(at 29.57 -18.3 0)
+		(at 29.57 -19.2 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(uuid "c83ddb46-1a61-5950-a14d-db1bf1e19283")
@@ -132,8 +132,8 @@
 		)
 	)
 	(fp_line
-		(start 41.37 -15.9)
-		(end 41.37 14.4)
+		(start 40.77 -16.2)
+		(end 40.77 14.7)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -142,9 +142,9 @@
 		(uuid "b457cb0c-5c08-59eb-b1d2-f29124ca89f4")
 	)
 	(fp_arc
-		(start 41.37 14.4)
-		(mid 42.57 15.6)
-		(end 43.77 14.4)
+		(start 40.77 14.7)
+		(mid 42.57 16.5)
+		(end 44.37 14.7)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -153,8 +153,8 @@
 		(uuid "a1ec5ebe-496c-5288-af0f-f4c8eee0c310")
 	)
 	(fp_line
-		(start 43.77 14.4)
-		(end 43.77 -15.9)
+		(start 44.37 14.7)
+		(end 44.37 -16.2)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -163,9 +163,9 @@
 		(uuid "8b8f2ce6-dfce-5282-bb7c-550579a0346f")
 	)
 	(fp_arc
-		(start 43.77 -15.9)
-		(mid 42.57 -17.1)
-		(end 41.37 -15.9)
+		(start 44.37 -16.2)
+		(mid 42.57 -18)
+		(end 40.77 -16.2)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -228,19 +228,8 @@
 		(layer "B.SilkS")
 		(uuid "afc8a015-4cae-5c09-aae0-3317ccfab04e")
 	)
-	(fp_rect
-		(start 40.87 -17.6)
-		(end 44.27 16.1)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.CrtYd")
-		(uuid "7dfc3a72-8f93-5e1b-96e6-18285da641dd")
-	)
 	(fp_poly
-		(pts (xy 27.8 -10.55) (xy 34.3 -10.55) (xy 34.3 -8.25) (xy 44.27 -8.25) (xy 44.27 8.25) (xy 34.3 8.25) (xy 34.3 10.55) (xy 27.8 10.55))
+		(pts (xy 27.8 -10.55) (xy 34.3 -10.55) (xy 34.3 -8.25) (xy 44.87 -8.25) (xy 44.87 8.25) (xy 34.3 8.25) (xy 34.3 10.55) (xy 27.8 10.55))
 		(stroke
 			(width 0.05)
 			(type solid)
