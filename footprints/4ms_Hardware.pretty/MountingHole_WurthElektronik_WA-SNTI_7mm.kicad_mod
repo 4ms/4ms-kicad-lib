@@ -1,0 +1,123 @@
+(footprint "MountingHole_WurthElektronik_WA-SNTI_7mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Mounting hole for a self-retaining spacer of the Wurth Elektronik WA-SNTI series, H=7mm")
+	(tags "mounting hole spacer")
+	(property "Reference" "REF**"
+		(at 0 -2.54 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0d305262-a087-421f-8987-88eb9c01309b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MountingHole_WurthElektronik_WA-SNTI_7mm"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8a16bd7f-d485-45de-9fa9-28cdb17a852c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f02a91f5-cd5f-426b-9903-f131a0eba0fa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "977c3758-860d-4537-85e5-a439a3460a6e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr exclude_from_pos_files)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 3.1 -1.8) (xy 3.1 1.8) (xy 0 3.58) (xy -3.1 1.8) (xy -3.1 -1.79) (xy 0 -3.58)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e46d32e6-dc95-4341-8a10-ef1b540c57d9")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4.08 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "edd7e5de-a0e7-4c97-bda9-7bc34578228e")
+	)
+	(fp_poly
+		(pts
+			(xy 3 -1.73) (xy 3 1.73) (xy 0 3.46) (xy -3 1.73) (xy -3 -1.73) (xy 0 -3.46)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b32f551f-7811-4437-bc90-4ddd658c378f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -3.048 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "82e9773e-5a5d-4221-af2b-f04166b204be")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 4 4)
+		(drill 4)
+		(layers "*.Cu" "*.Mask")
+		(uuid "0656628d-3e80-476b-b5f9-6fabc5c1793e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_4MS_LIBS}/3dmodels/Hardware.3dshapes/MountingHole_WurthElektronik_WA-SNTI_7mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
